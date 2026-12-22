@@ -39,10 +39,6 @@
 
   programs.git = {
     enable = true;
-    config = {
-      user.name = "nyapiu";
-      user.email = "hvasyak@gmail.com";
-    };
   };
 
   services.flatpak.enable = true;

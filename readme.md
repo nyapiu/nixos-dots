@@ -1,0 +1,1 @@
+My nixos configs. in graphics.nix, the driver is 580 for the GTX 1070. change it if you need to.
